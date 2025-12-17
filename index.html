@@ -1,0 +1,735 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000; min-height: 14.0px}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Apple SD Gothic Neo'; -webkit-text-stroke: #000000}
+    span.s1 {font-kerning: none}
+    span.s2 {font: 12.0px 'Apple SD Gothic Neo'; font-kerning: none}
+    span.s3 {font: 12.0px 'Apple Color Emoji'; font-kerning: none}
+    span.s4 {font: 12.0px 'Lucida Grande'; font-kerning: none}
+    span.s5 {font: 12.0px Helvetica; font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="ko"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;Loaning.ai SEO </span><span class="s2">클러스터</span><span class="s1"> </span><span class="s2">설계</span><span class="s1"> </span><span class="s2">가이드</span><span class="s1">&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>:root {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--primary-color: #0F172A; /* Deep Navy */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--accent-color: #3B82F6;<span class="Apple-converted-space">  </span>/* Bright Blue */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--text-color: #334155;<span class="Apple-converted-space">    </span>/* Slate Grey */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--light-bg: #F8FAFC;<span class="Apple-converted-space">      </span>/* Very Light Grey */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--border-color: #E2E8F0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--success-color: #10B981;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>--warning-color: #F59E0B;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Pretendard', sans-serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #EDF2F7;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--text-color);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>line-height: 1.6;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 40px 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.container {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>max-width: 900px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0 auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* Slide Common Style */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.slide {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-height: 600px; /* A4 Ratio approximation for screen */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 50px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 50px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overflow: hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>page-break-after: always;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* 1. Cover Slide Styling */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.cover-slide {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flex-direction: column;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: left;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.cover-slide::before {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>content: '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>top: 0; right: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 300px; height: 300px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: radial-gradient(circle, rgba(59,130,246,0.2) 0%, rgba(0,0,0,0) 70%);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.cover-header {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-left: 5px solid var(--accent-color);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding-left: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 60px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.cover-subtitle {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.2rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #94a3b8;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 500;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>letter-spacing: 1px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.cover-title {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 3rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 800;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>line-height: 1.2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.cover-desc {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #cbd5e1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>max-width: 80%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.cover-footer {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-top: 1px solid rgba(255,255,255,0.1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding-top: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: flex-end;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.brand-box {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #94a3b8;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.brand-box strong {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 5px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* 2. Content Slide Header */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.slide-header {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-bottom: 2px solid var(--light-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding-bottom: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.slide-title {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 700;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--primary-color);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>gap: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.chapter-tag {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 0.8rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 4px 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 600;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.ch-1 { background: #E0F2FE; color: #0369A1; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.ch-2 { background: #DCFCE7; color: #15803D; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.ch-3 { background: #FFEDD5; color: #C2410C; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.ch-4 { background: #F3E8FF; color: #7E22CE; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.slide-num {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #94a3b8;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 600;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* 3. Components */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.file-badge {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: inline-flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>gap: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #F1F5F9;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #475569;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 6px 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 0.85rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: monospace;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 1px solid #CBD5E1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.highlight-box {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: var(--light-bg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-left: 4px solid var(--accent-color);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 0 8px 8px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 20px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.highlight-box h4 {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0 0 8px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--primary-color);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.highlight-box p {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #475569;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>h3 {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.2rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--primary-color);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 25px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 700;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>ul, ol {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding-left: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #475569;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>li { margin-bottom: 8px; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* Flow Chart */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.flow-wrapper {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 40px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.flow-item {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flex: 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 1px solid #E2E8F0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: transform 0.2s;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.flow-item:hover { transform: translateY(-3px); border-color: var(--accent-color); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.flow-icon { font-size: 1.8rem; margin-bottom: 10px; color: var(--accent-color); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.flow-arrow { color: #CBD5E1; font-size: 1.5rem; margin: 0 10px; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* Tables */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.custom-table {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-collapse: collapse;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 0.95rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 20px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.custom-table th {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #F8FAFC;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: var(--primary-color);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 600;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: left;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-bottom: 2px solid #E2E8F0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.custom-table td {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-bottom: 1px solid #E2E8F0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>vertical-align: top;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #475569;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.tag {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: inline-block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 2px 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 0.75rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 600;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* Tips &amp; Footer */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.tip-box {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #FFFBEB;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 1px solid #FCD34D;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #92400E;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: flex-start;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>gap: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>strong { color: var(--primary-color); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* Print Optimization */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@media print {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>body { background: white; padding: 0; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>.container { max-width: 100%; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>.slide { box-shadow: none; margin: 0; border-radius: 0; border-bottom: 1px solid #ddd; min-height: 100vh; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>.cover-slide { -webkit-print-color-adjust: exact; print-color-adjust: exact; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div class="container"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide cover-slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="cover-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="cover-subtitle"&gt;Loaning.ai Internal Guide Vol.1&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h1 class="cover-title"&gt;SEO Cluster&lt;br&gt;Strategy Manual&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p class="cover-desc"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s2">보험</span><span class="s1">, </span><span class="s2">연금</span><span class="s1">, </span><span class="s2">가계부</span><span class="s1"> </span><span class="s2">등</span><span class="s1"> </span><span class="s2">타</span><span class="s1"> </span><span class="s2">부서를</span><span class="s1"> </span><span class="s2">위한</span><span class="s1"> </span><span class="s2">리스닝</span><span class="s1"> </span><span class="s2">마인드</span><span class="s1">(Listening Mind) </span><span class="s2">활용</span><span class="s1"> </span><span class="s2">가이드</span><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s2">데이터</span><span class="s1"> </span><span class="s2">기반의</span><span class="s1"> </span><span class="s2">고객</span><span class="s1"> </span><span class="s2">의도</span><span class="s1"> </span><span class="s2">분석부터</span><span class="s1"> </span><span class="s2">콘텐츠</span><span class="s1"> </span><span class="s2">매핑까지</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="cover-footer"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="brand-box"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;strong&gt;Content Marketing Team&lt;/strong&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>December, 2025</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div style="font-size: 2rem; opacity: 0.2;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i class="fas fa-chart-network"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="slide-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="slide-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="chapter-tag ch-1"&gt;Chapter 1&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s2">전체</span><span class="s1"> </span><span class="s2">프로세스</span><span class="s1"> </span><span class="s2">로드맵</span><span class="s1"> (Workflow)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="slide-num"&gt;02&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="highlight-box"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h4&gt;</span><span class="s3">💡</span><span class="s1"> Core Message&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;"</span><span class="s2">막연한</span><span class="s1"> '</span><span class="s2">감</span><span class="s1">(Feeling)'</span><span class="s2">이</span><span class="s1"> </span><span class="s2">아닌</span><span class="s1">, </span><span class="s2">데이터가</span><span class="s1"> </span><span class="s2">보여주는</span><span class="s1"> '</span><span class="s2">길</span><span class="s1">(Road)'</span><span class="s2">을</span><span class="s1"> </span><span class="s2">따라갑니다</span><span class="s1">."&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3&gt;</span><span class="s3">🔍</span><span class="s1"> SEO </span><span class="s2">클러스터</span><span class="s1"> </span><span class="s2">설계</span><span class="s1"> 4</span><span class="s2">단계</span><span class="s1">&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p style="color:#64748b; margin-bottom:30px;"&gt;</span><span class="s2">각</span><span class="s1"> </span><span class="s2">단계는</span><span class="s1"> </span><span class="s2">제공된</span><span class="s1"> </span><span class="s2">엑셀</span><span class="s1"> </span><span class="s2">템플릿</span><span class="s1"> </span><span class="s2">파일과</span><span class="s1"> </span><span class="s2">유기적으로</span><span class="s1"> </span><span class="s2">연결됩니다</span><span class="s1">.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="flow-wrapper"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flow-item"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flow-icon"&gt;&lt;i class="fas fa-search-location"&gt;&lt;/i&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;strong&gt;1. Discovery&lt;/strong&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="font-size:0.8rem; color:#64748b;"&gt;</span><span class="s2">광산</span><span class="s1"> </span><span class="s2">찾기</span><span class="s1">&lt;br&gt;(Step 1)&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flow-arrow"&gt;</span><span class="s4">→</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flow-item"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flow-icon"&gt;&lt;i class="fas fa-filter"&gt;&lt;/i&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;strong&gt;2. Filtering&lt;/strong&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="font-size:0.8rem; color:#64748b;"&gt;</span><span class="s2">옥석</span><span class="s1"> </span><span class="s2">가리기</span><span class="s1">&lt;br&gt;(Step 2)&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flow-arrow"&gt;</span><span class="s4">→</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flow-item"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flow-icon"&gt;&lt;i class="fas fa-sort-amount-up"&gt;&lt;/i&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;strong&gt;3. Scoring&lt;/strong&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="font-size:0.8rem; color:#64748b;"&gt;</span><span class="s2">우선순위</span><span class="s1"> </span><span class="s2">선정</span><span class="s1">&lt;br&gt;(Step 3, 4)&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flow-arrow"&gt;</span><span class="s4">→</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flow-item"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flow-icon"&gt;&lt;i class="fas fa-map-signs"&gt;&lt;/i&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;strong&gt;4. Mapping&lt;/strong&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="font-size:0.8rem; color:#64748b;"&gt;</span><span class="s2">전략</span><span class="s1"> </span><span class="s2">매핑</span><span class="s1">&lt;br&gt;(Step 5, 6)&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="slide-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="slide-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="chapter-tag ch-1"&gt;Chapter 1&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>[Step 1] </span><span class="s2">데이터</span><span class="s1"> </span><span class="s2">광산</span><span class="s1"> </span><span class="s2">발굴하기</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="slide-num"&gt;03&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="file-badge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-file-csv"&gt;&lt;/i&gt; </span><span class="s2">참조</span><span class="s1"> </span><span class="s2">파일</span><span class="s1">: Step1. KeywordAll.csv</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3&gt;</span><span class="s3">🛠️</span><span class="s1"> Action Items&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;ol&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;strong&gt;</span><span class="s2">리스닝</span><span class="s1"> </span><span class="s2">마인드</span><span class="s1"> </span><span class="s2">접속</span><span class="s1">:&lt;/strong&gt; '</span><span class="s2">인텐트</span><span class="s1"> </span><span class="s2">파인더</span><span class="s1">(Intent Finder)' </span><span class="s2">기능을</span><span class="s1"> </span><span class="s2">실행합니다</span><span class="s1">.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;strong&gt;</span><span class="s2">시드</span><span class="s1">(Seed) </span><span class="s2">키워드</span><span class="s1"> </span><span class="s2">입력</span><span class="s1">:&lt;/strong&gt;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="margin: 5px 0 10px 0; font-size: 0.95rem;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s2">우리</span><span class="s1"> </span><span class="s2">비즈니스의</span><span class="s1"> </span><span class="s2">가장</span><span class="s1"> </span><span class="s2">기초가</span><span class="s1"> </span><span class="s2">되는</span><span class="s1"> '</span><span class="s2">뿌리</span><span class="s1"> </span><span class="s2">단어</span><span class="s1">'</span><span class="s2">를</span><span class="s1"> </span><span class="s2">입력합니다</span><span class="s1">.&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;span style="color: #ef4444;"&gt;&lt;i class="fas fa-times-circle"&gt;&lt;/i&gt; Bad:&lt;/span&gt; "30</span><span class="s2">대</span><span class="s1"> </span><span class="s2">직장인</span><span class="s1"> </span><span class="s2">연금</span><span class="s1"> </span><span class="s2">저축</span><span class="s1"> </span><span class="s2">추천</span><span class="s1">" (</span><span class="s2">너무</span><span class="s1"> </span><span class="s2">구체적</span><span class="s1">)&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;span style="color: #10b981;"&gt;&lt;i class="fas fa-check-circle"&gt;&lt;/i&gt; Good:&lt;/span&gt; "</span><span class="s2">미국</span><span class="s1"> </span><span class="s2">연금</span><span class="s1">", "401k", "IRA", "</span><span class="s2">자동차</span><span class="s1"> </span><span class="s2">보험</span><span class="s1">" (</span><span class="s2">포괄적</span><span class="s1">)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;strong&gt;Raw Data </span><span class="s2">추출</span><span class="s1">:&lt;/strong&gt; </span><span class="s2">연관어</span><span class="s1">, </span><span class="s2">파생어를</span><span class="s1"> </span><span class="s2">포함한</span><span class="s1"> </span><span class="s2">전체</span><span class="s1"> </span><span class="s2">리스트를</span><span class="s1"> </span><span class="s2">다운로드합니다</span><span class="s1">.&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/ol&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="tip-box"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-lightbulb"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;strong&gt;Marketer's Tip: PAA (People Also Ask) </span><span class="s2">확인하기</span><span class="s1">&lt;/strong&gt;&lt;br&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">단순</span><span class="s5"> </span><span class="s1">키워드뿐만</span><span class="s5"> </span><span class="s1">아니라</span><span class="s5"> '</span><span class="s1">관련</span><span class="s5"> </span><span class="s1">질문</span><span class="s5">(PAA)' </span><span class="s1">데이터도</span><span class="s5"> </span><span class="s1">함께</span><span class="s5"> </span><span class="s1">수집하세요</span><span class="s5">. </span><span class="s1">고객들이</span><span class="s5"> </span><span class="s1">실제로</span><span class="s5"> </span><span class="s1">무엇을</span><span class="s5"> </span><span class="s1">궁금해하는지</span><span class="s5"> </span><span class="s1">보여주는</span><span class="s5"> </span><span class="s1">가장</span><span class="s5"> </span><span class="s1">강력한</span><span class="s5"> </span><span class="s1">단서입니다</span><span class="s5">.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="slide-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="slide-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="chapter-tag ch-2"&gt;Chapter 2&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>[Step 2] </span><span class="s2">옥석</span><span class="s1"> </span><span class="s2">가리기</span><span class="s1"> (Filtering)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="slide-num"&gt;04&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="file-badge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-file-csv"&gt;&lt;/i&gt; </span><span class="s2">참조</span><span class="s1"> </span><span class="s2">파일</span><span class="s1">: Step2. Keyword Filtering.csv</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3&gt;</span><span class="s3">🧹</span><span class="s1"> </span><span class="s2">필터링</span><span class="s1"> </span><span class="s2">기준</span><span class="s1"> </span><span class="s2">가이드</span><span class="s1">&lt;/h3&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span>&lt;p&gt;</span><span class="s1">수집된</span><span class="s5"> </span><span class="s1">수만</span><span class="s5"> </span><span class="s1">개의</span><span class="s5"> </span><span class="s1">키워드</span><span class="s5"> </span><span class="s1">중</span><span class="s5">, </span><span class="s1">우리</span><span class="s5"> </span><span class="s1">비즈니스에</span><span class="s5"> </span><span class="s1">실질적</span><span class="s5"> </span><span class="s1">도움이</span><span class="s5"> </span><span class="s1">되는</span><span class="s5"> </span><span class="s1">단어만</span><span class="s5"> </span><span class="s1">남기는</span><span class="s5"> </span><span class="s1">과정입니다</span><span class="s5">.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;table class="custom-table"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;th style="width: 50%; border-bottom: 2px solid #ef4444;"&gt;</span><span class="s3">❌</span><span class="s1"> </span><span class="s2">소거</span><span class="s1"> </span><span class="s2">조건</span><span class="s1"> (Negative)&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;th style="width: 50%; border-bottom: 2px solid #10b981;"&gt;</span><span class="s3">⭕</span><span class="s1"> </span><span class="s2">포함</span><span class="s1"> </span><span class="s2">조건</span><span class="s1"> (Positive)&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;strong&gt;"</span><span class="s2">트래픽은</span><span class="s1"> </span><span class="s2">있지만</span><span class="s1">, </span><span class="s2">고객은</span><span class="s1"> </span><span class="s2">아니다</span><span class="s1">"&lt;/strong&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s2">단순</span><span class="s1"> </span><span class="s2">정보성</span><span class="s1">, </span><span class="s2">무료</span><span class="s1"> </span><span class="s2">자료</span><span class="s1">, </span><span class="s2">부정적</span><span class="s1"> </span><span class="s2">이슈</span><span class="s1"> </span><span class="s2">등</span><span class="s1">&lt;br&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;em&gt;Example:&lt;/em&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;ul style="margin-top:5px; font-size:0.9rem;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;li&gt;</span><span class="s2">단순</span><span class="s1"> </span><span class="s2">뜻풀이</span><span class="s1">: `~</span><span class="s2">뜻</span><span class="s1">`, `~</span><span class="s2">정의</span><span class="s1">`, `~</span><span class="s2">스펠링</span><span class="s1">`&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;li&gt;</span><span class="s2">무료</span><span class="s1"> </span><span class="s2">자료</span><span class="s1">: `~</span><span class="s2">이미지</span><span class="s1">`, `~PPT`, `~</span><span class="s2">다운로드</span><span class="s1">`&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;li&gt;</span><span class="s2">가십</span><span class="s1">/</span><span class="s2">뉴스</span><span class="s1">: `~</span><span class="s2">사기</span><span class="s1">`, `~</span><span class="s2">뉴스</span><span class="s1">`, `~</span><span class="s2">사건</span><span class="s1">`&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;strong&gt;"</span><span class="s2">문제를</span><span class="s1"> </span><span class="s2">해결하려는</span><span class="s1"> </span><span class="s2">의도가</span><span class="s1"> </span><span class="s2">보인다</span><span class="s1">"&lt;/strong&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s2">비교</span><span class="s1">, </span><span class="s2">추천</span><span class="s1">, </span><span class="s2">방법</span><span class="s1">, </span><span class="s2">비용</span><span class="s1"> </span><span class="s2">등</span><span class="s1"> </span><span class="s2">행동</span><span class="s1"> </span><span class="s2">유발</span><span class="s1"> </span><span class="s2">단어</span><span class="s1">&lt;br&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;em&gt;Example:&lt;/em&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;ul style="margin-top:5px; font-size:0.9rem;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;li&gt;</span><span class="s2">비교</span><span class="s1">/</span><span class="s2">탐색</span><span class="s1">: `~</span><span class="s2">비교</span><span class="s1">`, `~</span><span class="s2">추천</span><span class="s1">`, `~</span><span class="s2">순위</span><span class="s1">`, `~</span><span class="s2">장단점</span><span class="s1">`&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;li&gt;</span><span class="s2">실행</span><span class="s1"> </span><span class="s2">의도</span><span class="s1">: `~</span><span class="s2">가입</span><span class="s1"> </span><span class="s2">방법</span><span class="s1">`, `~</span><span class="s2">신청</span><span class="s1">`, `~</span><span class="s2">서류</span><span class="s1">`&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;li&gt;</span><span class="s2">비용</span><span class="s1"> </span><span class="s2">고려</span><span class="s1">: `~</span><span class="s2">금리</span><span class="s1">`, `~</span><span class="s2">수수료</span><span class="s1">`, `~</span><span class="s2">계산기</span><span class="s1">`&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/ul&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/table&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="slide-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="slide-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="chapter-tag ch-2"&gt;Chapter 2&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>[Step 3] </span><span class="s2">효율성</span><span class="s1"> </span><span class="s2">분석</span><span class="s1"> (Scoring)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="slide-num"&gt;05&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="file-badge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-file-csv"&gt;&lt;/i&gt; </span><span class="s2">참조</span><span class="s1"> </span><span class="s2">파일</span><span class="s1">: Step3. Keyword Priority Scoring.csv</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3&gt;</span><span class="s3">📊</span><span class="s1"> KEI (Keyword Efficiency Index) </span><span class="s2">분석</span><span class="s1">&lt;/h3&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span>&lt;p&gt;</span><span class="s1">검색량</span><span class="s5">(</span><span class="s1">수요</span><span class="s5">)</span><span class="s1">은</span><span class="s5"> </span><span class="s1">많지만</span><span class="s5">, </span><span class="s1">경쟁</span><span class="s5">(</span><span class="s1">공급</span><span class="s5">)</span><span class="s1">은</span><span class="s5"> </span><span class="s1">적은</span><span class="s5"> '</span><span class="s1">틈새</span><span class="s5"> </span><span class="s1">시장</span><span class="s5">'</span><span class="s1">을</span><span class="s5"> </span><span class="s1">공략하기</span><span class="s5"> </span><span class="s1">위한</span><span class="s5"> </span><span class="s1">지표</span><span class="s5"> </span><span class="s1">분석</span><span class="s5"> </span><span class="s1">단계입니다</span><span class="s5">.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="highlight-box" style="background: #eff6ff; border-color: #3b82f6;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;strong&gt;</span><span class="s3">📌</span><span class="s1"> </span><span class="s2">핵심</span><span class="s1"> </span><span class="s2">공식</span><span class="s1">&lt;/strong&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>KEI </span><span class="s2">지수가</span><span class="s1"> </span><span class="s2">높다</span><span class="s1"> = </span><span class="s2">찾은</span><span class="s1"> </span><span class="s2">사람은</span><span class="s1"> </span><span class="s2">많은데</span><span class="s1">, </span><span class="s2">제대로</span><span class="s1"> </span><span class="s2">된</span><span class="s1"> </span><span class="s2">정보는</span><span class="s1"> </span><span class="s2">부족하다</span><span class="s1"> (</span><span class="s2">기회</span><span class="s1">!)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;table class="custom-table"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;th width="30%"&gt;</span><span class="s2">구분</span><span class="s1">&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;th&gt;</span><span class="s2">전략</span><span class="s1"> </span><span class="s2">가이드</span><span class="s1">&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;td&gt;&lt;strong&gt;</span><span class="s3">🥇</span><span class="s1"> </span><span class="s2">황금</span><span class="s1"> </span><span class="s2">키워드</span><span class="s1">&lt;/strong&gt;&lt;br&gt;&lt;span style="font-size:0.8rem; color:#64748b;"&gt;(High Vol, Low Comp)&lt;/span&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;strong&gt;</span><span class="s2">최우선</span><span class="s1"> </span><span class="s2">공략</span><span class="s1"> </span><span class="s2">대상</span><span class="s1">.&lt;/strong&gt; </span><span class="s2">경쟁사는</span><span class="s1"> </span><span class="s2">놓치고</span><span class="s1"> </span><span class="s2">있고</span><span class="s1"> </span><span class="s2">고객은</span><span class="s1"> </span><span class="s2">찾고</span><span class="s1"> </span><span class="s2">있는</span><span class="s1"> </span><span class="s2">영역입니다</span><span class="s1">.&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;em&gt;</span><span class="s2">예</span><span class="s1">: 2025 </span><span class="s2">미국</span><span class="s1"> </span><span class="s2">연말정산</span><span class="s1"> </span><span class="s2">환급금</span><span class="s1"> </span><span class="s2">조회</span><span class="s1">&lt;/em&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;td&gt;&lt;strong&gt;</span><span class="s3">🥈</span><span class="s1"> </span><span class="s2">롱테일</span><span class="s1"> </span><span class="s2">키워드</span><span class="s1">&lt;/strong&gt;&lt;br&gt;&lt;span style="font-size:0.8rem; color:#64748b;"&gt;(Low Vol, Low Comp)&lt;/span&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;strong&gt;</span><span class="s2">전환율의</span><span class="s1"> </span><span class="s2">핵심</span><span class="s1">.&lt;/strong&gt; </span><span class="s2">검색량은</span><span class="s1"> </span><span class="s2">적지만</span><span class="s1"> </span><span class="s2">구체적인</span><span class="s1"> </span><span class="s2">니즈가</span><span class="s1"> </span><span class="s2">있어</span><span class="s1"> </span><span class="s2">구매</span><span class="s1"> </span><span class="s2">전환율이</span><span class="s1"> </span><span class="s2">높습니다</span><span class="s1">.&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;em&gt;</span><span class="s2">예</span><span class="s1">: 30</span><span class="s2">대</span><span class="s1"> </span><span class="s2">자영업자</span><span class="s1"> 401k </span><span class="s2">가입</span><span class="s1"> </span><span class="s2">혜택</span><span class="s1">&lt;/em&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;td&gt;&lt;strong&gt;</span><span class="s3">🥉</span><span class="s1"> </span><span class="s2">대형</span><span class="s1"> </span><span class="s2">키워드</span><span class="s1">&lt;/strong&gt;&lt;br&gt;&lt;span style="font-size:0.8rem; color:#64748b;"&gt;(High Vol, High Comp)&lt;/span&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;strong&gt;</span><span class="s2">브랜딩</span><span class="s1"> </span><span class="s2">목적</span><span class="s1">.&lt;/strong&gt; </span><span class="s2">단기간</span><span class="s1"> </span><span class="s2">상위</span><span class="s1"> </span><span class="s2">노출은</span><span class="s1"> </span><span class="s2">어렵습니다</span><span class="s1">. </span><span class="s2">장기적</span><span class="s1"> </span><span class="s2">관점으로</span><span class="s1"> </span><span class="s2">접근합니다</span><span class="s1">.&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;em&gt;</span><span class="s2">예</span><span class="s1">: </span><span class="s2">미국</span><span class="s1"> </span><span class="s2">보험</span><span class="s1">, </span><span class="s2">대출</span><span class="s1">&lt;/em&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/table&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="slide-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="slide-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="chapter-tag ch-2"&gt;Chapter 2&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>[Step 4] </span><span class="s2">비즈니스</span><span class="s1"> </span><span class="s2">임팩트</span><span class="s1"> </span><span class="s2">점검</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="slide-num"&gt;06&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="file-badge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-file-csv"&gt;&lt;/i&gt; </span><span class="s2">참조</span><span class="s1"> </span><span class="s2">파일</span><span class="s1">: Step4. Priority Keyword.csv</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3&gt;</span><span class="s3">🎯</span><span class="s1"> </span><span class="s2">최종</span><span class="s1"> </span><span class="s2">선정</span><span class="s1"> </span><span class="s2">체크리스트</span><span class="s1">&lt;/h3&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span>&lt;p&gt;</span><span class="s1">데이터</span><span class="s5"> </span><span class="s1">점수가</span><span class="s5"> </span><span class="s1">아무리</span><span class="s5"> </span><span class="s1">좋아도</span><span class="s5">, </span><span class="s1">우리</span><span class="s5"> </span><span class="s1">비즈니스와</span><span class="s5"> </span><span class="s1">연결되지</span><span class="s5"> </span><span class="s1">않는다면</span><span class="s5"> </span><span class="s1">과감히</span><span class="s5"> </span><span class="s1">제외해야</span><span class="s5"> </span><span class="s1">합니다</span><span class="s5">.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div style="display: flex; gap: 20px; flex-wrap: wrap;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div style="flex: 1; background: #F8FAFC; padding: 20px; border-radius: 8px; border: 1px solid #E2E8F0;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h4 style="margin-top:0; color: #0F172A;"&gt;&lt;i class="fas fa-crosshairs" style="color:#10b981;"&gt;&lt;/i&gt; Product Fit&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="font-size:0.9rem;"&gt;</span><span class="s2">내부</span><span class="s1"> </span><span class="s2">데이터</span><span class="s1">(Amplitude </span><span class="s2">등</span><span class="s1">) </span><span class="s2">기준</span><span class="s1">, </span><span class="s2">실제</span><span class="s1"> </span><span class="s2">수익성이</span><span class="s1"> </span><span class="s2">높은</span><span class="s1"> </span><span class="s2">상품군과</span><span class="s1"> </span><span class="s2">연결되는가</span><span class="s1">?&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div style="flex: 1; background: #F8FAFC; padding: 20px; border-radius: 8px; border: 1px solid #E2E8F0;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h4 style="margin-top:0; color: #0F172A;"&gt;&lt;i class="fas fa-calendar-alt" style="color:#3b82f6;"&gt;&lt;/i&gt; Seasonality&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="font-size:0.9rem;"&gt;</span><span class="s2">지금</span><span class="s1"> </span><span class="s2">시점에</span><span class="s1"> </span><span class="s2">고객들이</span><span class="s1"> </span><span class="s2">찾는</span><span class="s1"> </span><span class="s2">시의성</span><span class="s1"> </span><span class="s2">있는</span><span class="s1"> </span><span class="s2">주제인가</span><span class="s1">? (</span><span class="s2">예</span><span class="s1">: </span><span class="s2">세금</span><span class="s1"> </span><span class="s2">보고</span><span class="s1"> </span><span class="s2">시즌</span><span class="s1">)&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div style="flex: 1; background: #F8FAFC; padding: 20px; border-radius: 8px; border: 1px solid #E2E8F0;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h4 style="margin-top:0; color: #0F172A;"&gt;&lt;i class="fas fa-pencil-alt" style="color:#f59e0b;"&gt;&lt;/i&gt; Authority&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="font-size:0.9rem;"&gt;</span><span class="s2">경쟁사보다</span><span class="s1"> </span><span class="s2">우리가</span><span class="s1"> </span><span class="s2">더</span><span class="s1"> '</span><span class="s2">깊고</span><span class="s1"> </span><span class="s2">전문적인</span><span class="s1">' </span><span class="s2">정보를</span><span class="s1"> </span><span class="s2">제공할</span><span class="s1"> </span><span class="s2">수</span><span class="s1"> </span><span class="s2">있는</span><span class="s1"> </span><span class="s2">영역인가</span><span class="s1">?&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3 style="margin-top: 40px;"&gt;</span><span class="s3">📝</span><span class="s1"> Output&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;</span><span class="s2">위</span><span class="s1"> </span><span class="s2">과정을</span><span class="s1"> </span><span class="s2">거쳐</span><span class="s1"> </span><span class="s2">최종적으로</span><span class="s1"> &lt;strong&gt;10~20</span><span class="s2">개의</span><span class="s1"> </span><span class="s2">핵심</span><span class="s1"> </span><span class="s2">키워드</span><span class="s1">(Priority Keyword)&lt;/strong&gt;</span><span class="s2">를</span><span class="s1"> </span><span class="s2">확정합니다</span><span class="s1">.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="slide-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="slide-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="chapter-tag ch-3"&gt;Chapter 3&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>[Step 5] </span><span class="s2">고객</span><span class="s1"> </span><span class="s2">여정</span><span class="s1"> </span><span class="s2">지도</span><span class="s1"> (Journey Map)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="slide-num"&gt;07&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="file-badge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-file-csv"&gt;&lt;/i&gt; </span><span class="s2">참조</span><span class="s1"> </span><span class="s2">파일</span><span class="s1">: Step5. Stragy_Keyword Journey.csv</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3&gt;</span><span class="s3">🗺️</span><span class="s1"> CDJ (Customer Decision Journey) </span><span class="s2">설계</span><span class="s1">&lt;/h3&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span>&lt;p&gt;</span><span class="s1">선별된</span><span class="s5"> </span><span class="s1">키워드를</span><span class="s5"> </span><span class="s1">고객의</span><span class="s5"> </span><span class="s1">의사결정</span><span class="s5"> </span><span class="s1">흐름에</span><span class="s5"> </span><span class="s1">맞춰</span><span class="s5"> </span><span class="s1">재배치합니다</span><span class="s5">. "</span><span class="s1">이</span><span class="s5"> </span><span class="s1">검색어는</span><span class="s5"> </span><span class="s1">어떤</span><span class="s5"> </span><span class="s1">마음으로</span><span class="s5"> </span><span class="s1">검색했을까</span><span class="s5">?"</span><span class="s1">를</span><span class="s5"> </span><span class="s1">고민합니다</span><span class="s5">.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;table class="custom-table"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;th style="background: #FFF7ED; color:#C2410C;"&gt;1. </span><span class="s2">탐색</span><span class="s1"> (Exploration)&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;th style="background: #FFEDD5; color:#9A3412;"&gt;2. </span><span class="s2">비교</span><span class="s1"> (Comparison)&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;th style="background: #FED7AA; color:#7C2D12;"&gt;3. </span><span class="s2">결정</span><span class="s1"> (Transaction)&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;strong&gt;"</span><span class="s2">이게</span><span class="s1"> </span><span class="s2">뭐지</span><span class="s1">?" (What)&lt;/strong&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;strong&gt;"</span><span class="s2">뭐가</span><span class="s1"> </span><span class="s2">더</span><span class="s1"> </span><span class="s2">좋지</span><span class="s1">?" (Which)&lt;/strong&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;strong&gt;"</span><span class="s2">이걸로</span><span class="s1"> </span><span class="s2">할래</span><span class="s1">!" (Action)&lt;/strong&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s2">문제</span><span class="s1"> </span><span class="s2">인식</span><span class="s1"> </span><span class="s2">단계</span><span class="s1">&lt;br&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;em&gt;Key: Definition, Trend&lt;/em&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>- </span><span class="s2">미국</span><span class="s1"> </span><span class="s2">연금</span><span class="s1"> </span><span class="s2">종류</span><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>- 401k</span><span class="s2">란</span><span class="s1">?&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>- </span><span class="s2">노후</span><span class="s1"> </span><span class="s2">자금</span><span class="s1"> </span><span class="s2">필요성</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s2">대안</span><span class="s1"> </span><span class="s2">평가</span><span class="s1"> </span><span class="s2">단계</span><span class="s1">&lt;br&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;em&gt;Key: VS, Rank, Review&lt;/em&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>- IRA vs 401k </span><span class="s2">비교</span><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>- </span><span class="s2">연금</span><span class="s1"> </span><span class="s2">수익률</span><span class="s1"> </span><span class="s2">순위</span><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>- </span><span class="s2">자동차</span><span class="s1"> </span><span class="s2">보험료</span><span class="s1"> </span><span class="s2">계산기</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s2">구매</span><span class="s1"> </span><span class="s2">직전</span><span class="s1"> </span><span class="s2">단계</span><span class="s1">&lt;br&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;em&gt;Key: Apply, Cost, Contact&lt;/em&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>- Loaning.ai </span><span class="s2">상담</span><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>- </span><span class="s2">연금</span><span class="s1"> </span><span class="s2">계좌</span><span class="s1"> </span><span class="s2">개설</span><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>- </span><span class="s2">견적</span><span class="s1"> </span><span class="s2">요청하기</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/table&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="slide-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="slide-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="chapter-tag ch-3"&gt;Chapter 3&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>[Step 6] </span><span class="s2">콘텐츠</span><span class="s1"> </span><span class="s2">형식</span><span class="s1"> </span><span class="s2">매핑</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="slide-num"&gt;08&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="file-badge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-file-csv"&gt;&lt;/i&gt; </span><span class="s2">참조</span><span class="s1"> </span><span class="s2">파일</span><span class="s1">: Step6. Funnel Definition.csv</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3&gt;</span><span class="s3">🎨</span><span class="s1"> </span><span class="s2">퍼널</span><span class="s1"> </span><span class="s2">단계별</span><span class="s1"> </span><span class="s2">최적</span><span class="s1"> </span><span class="s2">포맷</span><span class="s1"> </span><span class="s2">정의</span><span class="s1">&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;</span><span class="s2">키워드의</span><span class="s1"> </span><span class="s2">성격</span><span class="s1">(Intent)</span><span class="s2">에</span><span class="s1"> </span><span class="s2">따라</span><span class="s1"> </span><span class="s2">어떤</span><span class="s1"> </span><span class="s2">형식의</span><span class="s1"> </span><span class="s2">콘텐츠로</span><span class="s1"> </span><span class="s2">응대할지</span><span class="s1"> </span><span class="s2">결정합니다</span><span class="s1">.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div style="display: flex; flex-direction: column; gap: 15px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div style="border-left: 4px solid #94a3b8; padding-left: 15px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h4 style="margin:0; color:#475569;"&gt;</span><span class="s3">🧊</span><span class="s1"> TOFU (</span><span class="s2">인지</span><span class="s1"> </span><span class="s2">단계</span><span class="s1">)&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="margin:5px 0; font-size:0.95rem;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;strong&gt;</span><span class="s2">추천</span><span class="s1"> </span><span class="s2">포맷</span><span class="s1">:&lt;/strong&gt; </span><span class="s2">용어</span><span class="s1"> </span><span class="s2">설명</span><span class="s1"> </span><span class="s2">가이드</span><span class="s1">, </span><span class="s2">트렌드</span><span class="s1"> </span><span class="s2">리포트</span><span class="s1">, </span><span class="s2">기초</span><span class="s1"> </span><span class="s2">상식</span><span class="s1"> </span><span class="s2">블로그</span><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;strong&gt;</span><span class="s2">목표</span><span class="s1">:&lt;/strong&gt; </span><span class="s2">유입량</span><span class="s1"> </span><span class="s2">확보</span><span class="s1"> </span><span class="s2">및</span><span class="s1"> </span><span class="s2">브랜드</span><span class="s1"> </span><span class="s2">인지</span><span class="s1"> (Traffic &amp; Awareness)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div style="border-left: 4px solid #3b82f6; padding-left: 15px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h4 style="margin:0; color:#2563EB;"&gt;</span><span class="s3">💧</span><span class="s1"> MOFU (</span><span class="s2">고려</span><span class="s1"> </span><span class="s2">단계</span><span class="s1">)&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="margin:5px 0; font-size:0.95rem;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;strong&gt;</span><span class="s2">추천</span><span class="s1"> </span><span class="s2">포맷</span><span class="s1">:&lt;/strong&gt; </span><span class="s2">비교표</span><span class="s1">(Comparison Table), </span><span class="s2">계산기</span><span class="s1">(Calculator), </span><span class="s2">체크리스트</span><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;strong&gt;</span><span class="s2">목표</span><span class="s1">:&lt;/strong&gt; </span><span class="s2">신뢰도</span><span class="s1"> </span><span class="s2">확보</span><span class="s1"> </span><span class="s2">및</span><span class="s1"> </span><span class="s2">솔루션</span><span class="s1"> </span><span class="s2">우위</span><span class="s1"> </span><span class="s2">증명</span><span class="s1"> (Trust &amp; Solution)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div style="border-left: 4px solid #ef4444; padding-left: 15px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h4 style="margin:0; color:#DC2626;"&gt;</span><span class="s3">🔥</span><span class="s1"> BOFU (</span><span class="s2">전환</span><span class="s1"> </span><span class="s2">단계</span><span class="s1">)&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="margin:5px 0; font-size:0.95rem;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;strong&gt;</span><span class="s2">추천</span><span class="s1"> </span><span class="s2">포맷</span><span class="s1">:&lt;/strong&gt; </span><span class="s2">상품</span><span class="s1"> </span><span class="s2">상세</span><span class="s1"> </span><span class="s2">페이지</span><span class="s1">, </span><span class="s2">고객</span><span class="s1"> </span><span class="s2">성공</span><span class="s1"> </span><span class="s2">사례</span><span class="s1">(Case Study), </span><span class="s2">상담</span><span class="s1"> </span><span class="s2">신청</span><span class="s1"> </span><span class="s2">폼</span><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;strong&gt;</span><span class="s2">목표</span><span class="s1">:&lt;/strong&gt; </span><span class="s2">최종</span><span class="s1"> </span><span class="s2">가입</span><span class="s1"> </span><span class="s2">및</span><span class="s1"> </span><span class="s2">리드</span><span class="s1"> </span><span class="s2">확보</span><span class="s1"> (Conversion)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="slide-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="slide-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="chapter-tag ch-3"&gt;Chapter 3&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>[Final] SEO </span><span class="s2">클러스터</span><span class="s1"> </span><span class="s2">명세서</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="slide-num"&gt;09&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="file-badge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-file-csv"&gt;&lt;/i&gt; </span><span class="s2">참조</span><span class="s1"> </span><span class="s2">파일</span><span class="s1">: Step5. Stragy.csv (</span><span class="s2">종합</span><span class="s1">)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3&gt;</span><span class="s3">📋</span><span class="s1"> </span><span class="s2">작업</span><span class="s1"> </span><span class="s2">지시서</span><span class="s1">(Content Brief) </span><span class="s2">작성</span><span class="s1">&lt;/h3&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">        </span>&lt;p&gt;</span><span class="s1">앞선</span><span class="s5"> </span><span class="s1">모든</span><span class="s5"> </span><span class="s1">과정을</span><span class="s5"> </span><span class="s1">종합하여</span><span class="s5">, </span><span class="s1">에디터와</span><span class="s5"> </span><span class="s1">마케터가</span><span class="s5"> </span><span class="s1">실행할</span><span class="s5"> </span><span class="s1">수</span><span class="s5"> </span><span class="s1">있는</span><span class="s5"> </span><span class="s1">최종</span><span class="s5"> </span><span class="s1">설계도를</span><span class="s5"> </span><span class="s1">완성합니다</span><span class="s5">.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;table class="custom-table"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;th width="30%"&gt;</span><span class="s2">항목</span><span class="s1"> (Column)&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;th&gt;</span><span class="s2">작성</span><span class="s1"> </span><span class="s2">예시</span><span class="s1"> (Example)&lt;/th&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/thead&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;strong&gt;Target Keyword&lt;/strong&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;code&gt;401k </span><span class="s2">연금</span><span class="s1"> </span><span class="s2">조회</span><span class="s1">&lt;/code&gt; (</span><span class="s2">가장</span><span class="s1"> </span><span class="s2">공략하고</span><span class="s1"> </span><span class="s2">싶은</span><span class="s1"> </span><span class="s2">단어</span><span class="s1">)&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;strong&gt;Funnel Stage&lt;/strong&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;MOFU (</span><span class="s2">고려</span><span class="s1"> </span><span class="s2">단계</span><span class="s1"> - </span><span class="s2">내</span><span class="s1"> </span><span class="s2">연금이</span><span class="s1"> </span><span class="s2">어디</span><span class="s1"> </span><span class="s2">있는지</span><span class="s1"> </span><span class="s2">찾고</span><span class="s1"> </span><span class="s2">싶음</span><span class="s1">)&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;strong&gt;Content Title&lt;/strong&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;"</span><span class="s2">잠자는</span><span class="s1"> </span><span class="s2">내</span><span class="s1"> 401k </span><span class="s2">찾기</span><span class="s1">: 3</span><span class="s2">분</span><span class="s1"> </span><span class="s2">만에</span><span class="s1"> </span><span class="s2">조회하고</span><span class="s1"> </span><span class="s2">이관하는</span><span class="s1"> </span><span class="s2">법</span><span class="s1">"&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;strong&gt;Key Question&lt;/strong&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;</span><span class="s2">고객의</span><span class="s1"> </span><span class="s2">핵심</span><span class="s1"> </span><span class="s2">질문</span><span class="s1">: &lt;em&gt;"</span><span class="s2">옛날</span><span class="s1"> </span><span class="s2">회사에서</span><span class="s1"> </span><span class="s2">든</span><span class="s1"> </span><span class="s2">연금</span><span class="s1">, </span><span class="s2">어떻게</span><span class="s1"> </span><span class="s2">확인하지</span><span class="s1">?"&lt;/em&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;strong&gt;Landing URL&lt;/strong&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;td&gt;</span><span class="s2">콘텐츠</span><span class="s1"> </span><span class="s2">읽은</span><span class="s1"> </span><span class="s2">후</span><span class="s1"> </span><span class="s2">이동할</span><span class="s1"> </span><span class="s2">곳</span><span class="s1">: &lt;code&gt;/product/pension-finder&lt;/code&gt;&lt;/td&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/tbody&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/table&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="tip-box"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i class="fas fa-comment-dots"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;strong&gt;Why This Matters:&lt;/strong&gt;&lt;br&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">명세서가</span><span class="s5"> </span><span class="s1">구체적일수록</span><span class="s5"> </span><span class="s1">콘텐츠의</span><span class="s5"> </span><span class="s1">퀄리티가</span><span class="s5"> </span><span class="s1">높아집니다</span><span class="s5">. </span><span class="s1">제작자</span><span class="s5">(Writer)</span><span class="s1">가</span><span class="s5"> '</span><span class="s1">누구에게</span><span class="s5">', '</span><span class="s1">왜</span><span class="s5">' </span><span class="s1">이</span><span class="s5"> </span><span class="s1">글을</span><span class="s5"> </span><span class="s1">쓰는지</span><span class="s5"> </span><span class="s1">명확히</span><span class="s5"> </span><span class="s1">이해해야</span><span class="s5"> </span><span class="s1">독자를</span><span class="s5"> </span><span class="s1">설득할</span><span class="s5"> </span><span class="s1">수</span><span class="s5"> </span><span class="s1">있습니다</span><span class="s5">.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="slide"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="slide-header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="slide-title"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="chapter-tag ch-4"&gt;Chapter 4&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s2">가이드를</span><span class="s1"> </span><span class="s2">마치며</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="slide-num"&gt;10&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="highlight-box" style="background: #F3E8FF; border-color: #7E22CE;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h4&gt;</span><span class="s3">🚀</span><span class="s1"> Success Checkpoints&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p&gt;</span><span class="s2">콘텐츠</span><span class="s1"> </span><span class="s2">발행</span><span class="s1"> </span><span class="s2">전</span><span class="s1">, </span><span class="s2">마지막으로</span><span class="s1"> </span><span class="s2">스스로에게</span><span class="s1"> </span><span class="s2">질문해</span><span class="s1"> </span><span class="s2">봅니다</span><span class="s1">.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;ul style="font-size: 1.05rem; line-height: 2;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;i class="fas fa-check" style="color:#10b981; margin-right:10px;"&gt;&lt;/i&gt; </span><span class="s2">검색량</span><span class="s1">(Volume)</span><span class="s2">보다</span><span class="s1"> &lt;strong&gt;</span><span class="s2">고객</span><span class="s1"> </span><span class="s2">의도</span><span class="s1">(Intent)&lt;/strong&gt;</span><span class="s2">에</span><span class="s1"> </span><span class="s2">집중했는가</span><span class="s1">?&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;i class="fas fa-check" style="color:#10b981; margin-right:10px;"&gt;&lt;/i&gt; </span><span class="s2">우리</span><span class="s1"> </span><span class="s2">서비스로</span><span class="s1"> </span><span class="s2">자연스럽게</span><span class="s1"> </span><span class="s2">연결되는</span><span class="s1"> &lt;strong&gt;</span><span class="s2">연결</span><span class="s1"> </span><span class="s2">고리</span><span class="s1">(CTA)&lt;/strong&gt;</span><span class="s2">가</span><span class="s1"> </span><span class="s2">있는가</span><span class="s1">?&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;i class="fas fa-check" style="color:#10b981; margin-right:10px;"&gt;&lt;/i&gt; </span><span class="s2">경쟁사보다</span><span class="s1"> &lt;strong&gt;</span><span class="s2">더</span><span class="s1"> </span><span class="s2">깊고</span><span class="s1"> </span><span class="s2">유용한</span><span class="s1"> </span><span class="s2">정보</span><span class="s1">(Deep Dive)&lt;/strong&gt;</span><span class="s2">를</span><span class="s1"> </span><span class="s2">담았는가</span><span class="s1">?&lt;/li&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;hr style="border:0; border-top:1px solid #E2E8F0; margin: 40px 0;"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3&gt;</span><span class="s3">💬</span><span class="s1"> </span><span class="s2">자주</span><span class="s1"> </span><span class="s2">묻는</span><span class="s1"> </span><span class="s2">질문</span><span class="s1"> (FAQ)&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div style="background: #F8FAFC; padding: 20px; border-radius: 8px;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p style="margin-bottom: 15px;"&gt;&lt;strong&gt;Q. </span><span class="s2">검색량이</span><span class="s1"> </span><span class="s2">월</span><span class="s1"> 100</span><span class="s2">건도</span><span class="s1"> </span><span class="s2">안</span><span class="s1"> </span><span class="s2">되는</span><span class="s1"> </span><span class="s2">키워드도</span><span class="s1"> </span><span class="s2">해야</span><span class="s1"> </span><span class="s2">하나요</span><span class="s1">?&lt;/strong&gt;&lt;br&gt;</span></p>
+<p class="p3"><span class="s5"><span class="Apple-converted-space">            </span>A. </span><span class="s1">네</span><span class="s5">, </span><span class="s1">전환율이</span><span class="s5"> </span><span class="s1">높다면</span><span class="s5"> </span><span class="s1">필수입니다</span><span class="s5">. </span><span class="s1">롱테일</span><span class="s5"> </span><span class="s1">키워드가</span><span class="s5"> </span><span class="s1">모여</span><span class="s5"> </span><span class="s1">거대한</span><span class="s5"> </span><span class="s1">트래픽을</span><span class="s5"> </span><span class="s1">만듭니다</span><span class="s5">.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p style="margin: 0;"&gt;&lt;strong&gt;Q. </span><span class="s2">데이터</span><span class="s1"> </span><span class="s2">업데이트는</span><span class="s1"> </span><span class="s2">언제</span><span class="s1"> </span><span class="s2">하나요</span><span class="s1">?&lt;/strong&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>A. </span><span class="s2">분기</span><span class="s1"> 1</span><span class="s2">회</span><span class="s1">(3</span><span class="s2">개월</span><span class="s1">) </span><span class="s2">재검토를</span><span class="s1"> </span><span class="s2">권장하며</span><span class="s1">, </span><span class="s2">세금</span><span class="s1"> </span><span class="s2">보고</span><span class="s1"> </span><span class="s2">등</span><span class="s1"> </span><span class="s2">이슈</span><span class="s1"> </span><span class="s2">시즌에는</span><span class="s1"> </span><span class="s2">즉시</span><span class="s1"> </span><span class="s2">반영합니다</span><span class="s1">.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top: 50px; text-align: center; color: #64748b; font-size: 0.9rem;"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;strong&gt;Loaning.ai Content Marketing Team&lt;/strong&gt;&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>Data-Driven SEO Strategy Guide Ver 1.0</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
